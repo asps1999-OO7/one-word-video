@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+client_secret.json
+token.json
+
+# Generated media
+output/
+temp/
+*.mp3
+*.mp4
+*.mov
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
